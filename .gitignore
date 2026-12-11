@@ -32,6 +32,15 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# embedded PGlite database for offline development
+/.local-pglite/
+
+# optional native PostgreSQL cluster for offline development
+/.local-postgres/
+/.local-postgres.broken/
+/.local-postgres.log
 
 # vercel
 .vercel
